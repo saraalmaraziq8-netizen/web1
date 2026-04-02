@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+
+<header>
+<div class="logo">Gallery</div>
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+<nav id="navLinks">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="sustainability.html">Sustainability</a>
+<a href="contact.html">Contact</a>
+<button id="darkModeToggle">🌙</button>
+</nav>
+</header>
+
+<div class="section">
+
+<img src="https://www.kredinbankadan.com/wp-content/uploads/2022/12/%D9%83%D9%84%D8%A7%D8%A8-%D9%87%D8%A7%D8%B3%D9%83%D9%8A.jpg">
+<img src="https://pic.i7lm.com/wp-content/uploads/2020/01/12-28.jpg"
+<img src="https://pic.i7lm.com/wp-content/uploads/2020/01/golden-retriever-bokeh-labrador-lawn-dogs.jpg">
+<img src="https://pic.i7lm.com/wp-content/uploads/2020/01/2-41.jpg"
+</div>
+<script>
+const btn = document.getElementById("darkModeToggle");
+
+// تحميل الحالة
+if (localStorage.getItem("darkMode") === "on") {
+  document.body.classList.add("dark-mode");
+  btn.textContent = "☀️";
+}
+
+btn.onclick = function () {
+  document.body.classList.toggle("dark-mode");
+
+  if (document.body.classList.contains("dark-mode")) {
+    localStorage.setItem("darkMode", "on");
+    btn.textContent = "☀️";
+  } else {
+    localStorage.setItem("darkMode", "off");
+    btn.textContent = "🌙";
+  }
+};
+</script>
+</body>
+</html>

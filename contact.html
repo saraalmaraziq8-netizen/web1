@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+
+<header>
+<div class="logo">Contact</div>
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+<nav id="navLinks">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="sustainability.html">Sustainability</a>
+<a href="contact.html">Contact</a>
+<button id="darkModeToggle">🌙</button>
+</nav>
+</header>
+
+<div class="section">
+<h2>Contact Us</h2>
+
+<p> <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loving Homes</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#e6b77a;
+}
+
+/* Navbar */
+
+.navbar{
+    background:#4b3a52;
+    color:white;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.nav-links a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-size:16px;
+}
+
+/* Form */
+
+.contact-container{
+    width:400px;
+    margin:50px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.contact-container h2{
+    text-align:center;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+textarea{
+    height:100px;
+}
+
+button{
+    width:100%;
+    margin-top:20px;
+    padding:12px;
+    border:none;
+    background:#7a4d4d;
+    color:white;
+    font-size:16px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#5c3a3a;
+}
+
+</style>
+</head>
+
+<body>
+
+
+
+<div class="contact-container">
+
+    <label>Name</label>
+    <input type="text" placeholder="Your Name">
+
+    <label>Email</label>
+    <input type="email" placeholder="Your Email">
+
+    <label>Phone</label>
+    <input type="text" placeholder="Phone Number">
+
+    <label>Subject</label>
+    <input type="text" placeholder="Subject">
+
+    <label>Message</label>
+    <textarea placeholder="Write your message here..."></textarea>
+
+    <button>Send Message</button>
+
+</div>
+
+</body>
+</html></p>
+<p></p>
+
+</div>
+<script>
+const btn = document.getElementById("darkModeToggle");
+
+// تحميل الحالة
+if (localStorage.getItem("darkMode") === "on") {
+  document.body.classList.add("dark-mode");
+  btn.textContent = "☀️";
+}
+
+btn.onclick = function () {
+  document.body.classList.toggle("dark-mode");
+
+  if (document.body.classList.contains("dark-mode")) {
+    localStorage.setItem("darkMode", "on");
+    btn.textContent = "☀️";
+  } else {
+    localStorage.setItem("darkMode", "off");
+    btn.textContent = "🌙";
+  }
+};
+</script>
+</body>
+</html>

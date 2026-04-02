@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LOVING HOMES</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+
+<header>
+<div class="logo">🏨 LOVING HOMES</div>
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+<nav id="navLinks">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="sustainability.html">Sustainability</a>
+<a href="contact.html">Contact</a>
+<button id="darkModeToggle">🌙</button>
+</nav>
+</header>
+
+<div class="section">
+<h1>Welcome to Loving Homes Hotels</h1>
+
+<p id="homeText">
+Experience luxury, comfort, and sustainable living at Loving Homes Hotels.
+</p>
+
+<button onclick="speakEnglish(homeText.innerText)">🔊 Play</button>
+<button onclick="zoomIn()">🔍 Zoom In</button>
+<button onclick="zoomOut()">🔎 Zoom Out</button>
+
+<img src="https://pic.i7lm.com/wp-content/uploads/2020/01/golden-retriever-bokeh-labrador-lawn-dogs.jpg">
+<img src="https://tse3.mm.bing.net/th/id/OIP.ggVZrw4cVdxBq50oT1hiWwHaEO?rs=1&pid=ImgDetMain&o=7&rm=3"
+
+
+</div>
+
+<footer>
+© 2026 LOVING HOMES Hotels
+</footer>
+
+<script>
+const btn = document.getElementById("darkModeToggle");
+
+// تحميل الحالة
+if (localStorage.getItem("darkMode") === "on") {
+  document.body.classList.add("dark-mode");
+  btn.textContent = "☀️";
+}
+
+btn.onclick = function () {
+  document.body.classList.toggle("dark-mode");
+
+  if (document.body.classList.contains("dark-mode")) {
+    localStorage.setItem("darkMode", "on");
+    btn.textContent = "☀️";
+  } else {
+    localStorage.setItem("darkMode", "off");
+    btn.textContent = "🌙";
+  }
+};
+</script>
+
+</body>
+</html>

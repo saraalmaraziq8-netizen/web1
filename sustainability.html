@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sustainability</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+
+<header>
+<div class="logo">Sustainability</div>
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+<nav id="navLinks">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="sustainability.html">Sustainability</a>
+<a href="contact.html">Contact</a>
+<button id="darkModeToggle">🌙</button>
+</nav>
+</header>
+
+<div class="section">
+<h2>Eco-Friendly Commitment</h2>
+
+<p id="greenText">
+We use solar energy, reduce plastic waste, and support local communities.
+</p>
+
+<button onclick="speakEnglish(greenText.innerText)">🔊 Play</button>
+
+<div class="cards">
+  <div class="card">
+    <img src="https://mybayutcdn.bayut.com/mybayut/wp-content/uploads/%D8%AD%D8%AF%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D9%83%D9%84%D8%A7%D8%A8-%D9%81%D9%8A-%D8%AF%D8%A8%D9%8A-_-Body-2-27-9-22_ar-640x400.jpg" alt="dog">
+    <h3>Featured</h3>
+    <p>The premium package includes four daily walks and four activities every day to keep the dog active and happy it also provides a private grass area where the dog can play and relax safely in addition daily photo updates are sent to the pet owner to stay informed about their pet activities rewards are also given based on the agreement with the pet owner to encourage positive behavior and ensure the best care for the pet.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://media.istockphoto.com/id/1497007871/photo/woman-patting-samoyed-dog.jpg?s=612x612&w=0&k=20&c=6UWkNntlgKKeOKgQMaFfj7RQsIQo1zxCYXivr4K6bbo=" alt="dog">
+    <h3>Classic</h3>
+    <p>The classic package includes three daily walks and three activities every day to keep the dog active and comfortable It also provides an indoor play area where dogs can play safely In addition there is a relaxation area for rest and comfort The package also includes a grooming and cleaning session to keep the dog healthy and well cared for.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.KD5Fa4Hw15X_oZ8UBsaoUQHaEw?w=600&h=386&rs=1&pid=ImgDetMain&o=7&rm=3" alt="dog">
+    <h3>Today</h3>
+    <p>The daily routine includes walking twice a day to ensure regular exercise and activity There is a dedicated fitness trail and an outdoor play area available for recreation Additionally the facility features a sand digging pit for extra engagement For long term stays or dogs with specific requirements customers should contact the company to arrange any customized packages.</p>
+  </div>
+</div>
+</div>
+<script>
+const btn = document.getElementById("darkModeToggle");
+
+// تحميل الحالة
+if (localStorage.getItem("darkMode") === "on") {
+  document.body.classList.add("dark-mode");
+  btn.textContent = "☀️";
+}
+
+btn.onclick = function () {
+  document.body.classList.toggle("dark-mode");
+
+  if (document.body.classList.contains("dark-mode")) {
+    localStorage.setItem("darkMode", "on");
+    btn.textContent = "☀️";
+  } else {
+    localStorage.setItem("darkMode", "off");
+    btn.textContent = "🌙";
+  }
+};
+</script>
+</body>
+</html>
